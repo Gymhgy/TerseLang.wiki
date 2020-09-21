@@ -179,8 +179,6 @@
 | 怎 | String | All indexes of s within S | List | `个` | `h` | `H` |
 | 出 | String | Delete all instances of s from S | String | `好` | `i` | `I` |
 | 出 | List | For each pair of strings (s1, s2) in l, replace each instance of s1 in S with s2. If there are odd number of elements in l, for the last element it is replaced with empty string | String | `好` | `i` | `I` |
-| 出 | string | Delete all instances of s from S | String | `好` | `i` | `I` |
-| 出 | string | For each pair of strings (s1, s2) in l, replace each instance of s1 in S with s2. If there are odd number of elements in l, for the last element it is replaced with empty string | String | `好` | `i` | `I` |
 | 点 | Lambda[T,Number] | Map | List | `来` | `j` | `J` |
 | 起 | Lambda[T,Number] | Filter | String | `人` | `k` | `K` |
 | 天 | Lambda[T,Number] | Group By | List[List[String]] | `那` | `l` | `L` |
