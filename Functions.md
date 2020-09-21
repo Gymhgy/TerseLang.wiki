@@ -108,7 +108,7 @@
 | 和 | Number | Addition | Number | `们` | `a` | `A` |
 | 和 | String | Append s to N | String | `们` | `a` | `A` |
 | 和 | List | Prepend N to l | List | `们` | `a` | `A` |
-| 真 | Number | Subtraction | Number | `一` | `c` | `C` |
+| 下 | Number | Subtraction | Number | `这` | `b` | `B` |
 | 真 | Number | Multiplication | Number | `一` | `c` | `C` |
 | 现 | Number | Division | Number | `他` | `d` | `D` |
 | 做 | Number | Range [x..y] | List | `么` | `e` | `E` |
