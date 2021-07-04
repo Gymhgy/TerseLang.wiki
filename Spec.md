@@ -182,6 +182,3 @@ That is where the tier-unlimited form comes in. For a tier-unlimited form functi
 A program is made of a series of expressions. Expressions, are made of a starting value (atom) and a series of function calls.
 
 Expressions can also be followed by "?", followed by 2 more expressions. This is an if statement. Looping in Terse is either done by mapping a string or list, or with the `如` function of numbers, which creates a range [0..N) and maps it with a given lambda.
-
-## This language sounds confusing...
-Don't worry if you don't get it, it's not your fault! This language was not made for practicality, it was made to be the shortest at solving problems!
