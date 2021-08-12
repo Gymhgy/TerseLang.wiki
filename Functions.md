@@ -105,185 +105,185 @@
 -------------------
 | Symbol | Argument Type | Description | Output Type | Tier 0 | 1 | 2 |
 ---------|---------------|-------------|-------------|--------|---|---|
-| 和 | Number | Addition | Number | `们` | `a` | `A` |
-| 和 | String | Append s to N | String | `们` | `a` | `A` |
-| 和 | List | Prepend N to l | List | `们` | `a` | `A` |
-| 下 | Number | Subtraction | Number | `这` | `b` | `B` |
-| 真 | Number | Multiplication | Number | `一` | `c` | `C` |
-| 现 | Number | Division | Number | `他` | `d` | `D` |
-| 做 | Number | Range [x..y] | List | `么` | `e` | `E` |
-| 大 | Number | Modulus | Number | `在` | `f` | `F` |
-| 啊 | Number | Round up to nearest multiple of n | Number | `有` | `g` | `G` |
-| 怎 | Number | Round down to nearest multiple of n | Number | `个` | `h` | `H` |
-| 出 | Number | To nth power of 10, multplied by N | Number | `好` | `i` | `I` |
-| 点 | Number | Compare: N == n -> 0, N > n -> 1, N < n -> -1 | Number | `来` | `j` | `J` |
-| 起 | Number | Coprime N to n | Number | `人` | `k` | `K` |
-| 天 | Number | Smaller of caller and argument | Number | `那` | `l` | `L` |
-| 把 | Number | Larger of N and n | Number | `要` | `m` | `M` |
-| 开 | Number | n - N (subtraction but reversed) | Number | `会` | `n` | `N` |
-| 让 | Number | N to nth power | Number | `就` | `o` | `O` |
-| 给 | Number | nth root of N | Number | `什` | `p` | `P` |
-| 但 | Number | Round to nearest multiple of n | Number | `没` | `q` | `Q` |
-| 谢 | Number | Base n string | String | `到` | `r` | `R` |
-| 谢 | String | Base s string | String | `到` | `r` | `R` |
-| 谢 | String | Base s string | String | `到` | `r` | `R` |
-| 着 | Number | DivRem | List | `说` | `s` | `S` |
-| 只 | Lambda[Number] | First integer greater than or equal to x that fulfills the lambda | Number | `吗` | `t` | `T` |
-| 些 | String | Get Nth character of s | String | `为` | `u` | `U` |
-| 些 | List | Get Nth character of l | T | `为` | `u` | `U` |
-| 如 | Lambda[Number] | Create range [0..N), then map it with Lambda | List | `想` | `v` | `V` |
-| 家 | Number |  | Number | `能` | `w` | `W` |
-| 后 | Number |  | Number | `上` | `x` | `X` |
-| 儿 | Number |  | Number | `去` | `y` | `Y` |
-| 多 | Number |  | Number | `道` | `z` | `Z` |
-| 意 | Number |  | Number | `她` | `^` | `!` |
-| 别 | Number |  | Number | `很` | `_` | `#` |
-| 所 | Number |  | Number | `看` | `` ` `` | `$` |
-| 话 | Number |  | Number | `可` | `{` | `%` |
-| 小 | Number |  | Number | `知` | `\|` | `&` |
-| 自 | Number |  | Number | `得` | `~` | `(` |
-| 回 | Number |  | Number | `过` | `？` | `*` |
-| 然 | Number |  | Number | `吧` | `、` | `+` |
-| 果 | Number |  | Number | `还` | `！` | `,` |
-| 发 | Number |  | Number | `对` | `￥` | `-` |
-| 见 | Number |  | Number | `里` | `…` | `/` |
-| 心 | Number |  | Number | `以` | `（` | `:` |
-| 走 | Number |  | Number | `都` | `—` | `;` |
-| 定 | Number |  | Number | `事` | `你` | `<` |
-| 听 | Number |  | Number | `子` | `我` | `=` |
-| 觉 | Number |  | Number | `生` | `的` | `>` |
-| 太 | Number |  | Number | `时` | `是` | `?` |
-| 该 | Number | Pair | List | `样` | `了` | `@` |
-| 该 | String | Pair | List | `样` | `了` | `@` |
-| 该 | List | Pair | List | `样` | `了` | `@` |
-| 当 | Number | Equals | Number | `也` | `不` | `\` |
-| 当 | String | Equals | Number | `也` | `不` | `\` |
-| 当 | List | Equals | Number | `也` | `不` | `\` |
+| 和 | Number | Addition | Number | `A` | `a` | `们` |
+| 和 | String | Append s to N | String | `A` | `a` | `们` |
+| 和 | List | Prepend N to l | List | `A` | `a` | `们` |
+| 下 | Number | Subtraction | Number | `B` | `b` | `这` |
+| 真 | Number | Multiplication | Number | `C` | `c` | `一` |
+| 现 | Number | Division | Number | `D` | `d` | `他` |
+| 做 | Number | Range [x..y] | List | `E` | `e` | `么` |
+| 大 | Number | Modulus | Number | `F` | `f` | `在` |
+| 啊 | Number | Round up to nearest multiple of n | Number | `G` | `g` | `有` |
+| 怎 | Number | Round down to nearest multiple of n | Number | `H` | `h` | `个` |
+| 出 | Number | To nth power of 10, multplied by N | Number | `I` | `i` | `好` |
+| 点 | Number | Compare: N == n -> 0, N > n -> 1, N < n -> -1 | Number | `J` | `j` | `来` |
+| 起 | Number | Coprime N to n | Number | `K` | `k` | `人` |
+| 天 | Number | Smaller of caller and argument | Number | `L` | `l` | `那` |
+| 把 | Number | Larger of N and n | Number | `M` | `m` | `要` |
+| 开 | Number | n - N (subtraction but reversed) | Number | `N` | `n` | `会` |
+| 让 | Number | N to nth power | Number | `O` | `o` | `就` |
+| 给 | Number | nth root of N | Number | `P` | `p` | `什` |
+| 但 | Number | Round to nearest multiple of n | Number | `Q` | `q` | `没` |
+| 谢 | Number | Base n string | String | `R` | `r` | `到` |
+| 谢 | String | Base s string | String | `R` | `r` | `到` |
+| 谢 | String | Base s string | String | `R` | `r` | `到` |
+| 着 | Number | DivRem | List | `S` | `s` | `说` |
+| 只 | Lambda[Number] | First integer greater than or equal to x that fulfills the lambda | Number | `T` | `t` | `吗` |
+| 些 | String | Get Nth character of s | String | `U` | `u` | `为` |
+| 些 | List | Get Nth character of l | T | `U` | `u` | `为` |
+| 如 | Lambda[Number] | Create range [0..N), then map it with Lambda | List | `V` | `v` | `想` |
+| 家 | Number |  | Number | `W` | `w` | `能` |
+| 后 | Number |  | Number | `X` | `x` | `上` |
+| 儿 | Number |  | Number | `Y` | `y` | `去` |
+| 多 | Number |  | Number | `Z` | `z` | `道` |
+| 意 | Number |  | Number | `!` | `^` | `她` |
+| 别 | Number |  | Number | `#` | `_` | `很` |
+| 所 | Number |  | Number | `$` | `` ` `` | `看` |
+| 话 | Number |  | Number | `%` | `{` | `可` |
+| 小 | Number |  | Number | `&` | `\|` | `知` |
+| 自 | Number |  | Number | `(` | `~` | `得` |
+| 回 | Number |  | Number | `*` | `？` | `过` |
+| 然 | Number |  | Number | `+` | `、` | `吧` |
+| 果 | Number |  | Number | `,` | `！` | `还` |
+| 发 | Number |  | Number | `-` | `￥` | `对` |
+| 见 | Number |  | Number | `/` | `…` | `里` |
+| 心 | Number |  | Number | `:` | `（` | `以` |
+| 走 | Number |  | Number | `;` | `—` | `都` |
+| 定 | Number |  | Number | `<` | `你` | `事` |
+| 听 | Number |  | Number | `=` | `我` | `子` |
+| 觉 | Number |  | Number | `>` | `的` | `生` |
+| 太 | Number |  | Number | `?` | `是` | `时` |
+| 该 | Number | Pair | List | `@` | `了` | `样` |
+| 该 | String | Pair | List | `@` | `了` | `样` |
+| 该 | List | Pair | List | `@` | `了` | `样` |
+| 当 | Number | Equals | Number | `\` | `不` | `也` |
+| 当 | String | Equals | Number | `\` | `不` | `也` |
+| 当 | List | Equals | Number | `\` | `不` | `也` |
 
 ## String
 
 -------------------
 | Symbol | Argument Type | Description | Output Type | Tier 0 | 1 | 2 |
 ---------|---------------|-------------|-------------|--------|---|---|
-| 和 | String | Concatenation | String | `们` | `a` | `A` |
-| 和 | Number | Concatenation | String | `们` | `a` | `A` |
-| 和 | Number | Prepend S to l | String | `们` | `a` | `A` |
-| 下 | String | Split S on s | List | `这` | `b` | `B` |
-| 下 | Number | Split S on n | List | `这` | `b` | `B` |
-| 真 | String | Prepend S with s | String | `一` | `c` | `C` |
-| 现 | Number | Split S into chunks of size n | List | `他` | `d` | `D` |
-| 做 | Number | Split S into n chunks containing consecutive elements | List | `么` | `e` | `E` |
-| 大 | String | First index of s within S | Number | `在` | `f` | `F` |
-| 啊 | String | Last index of s within S | Number | `有` | `g` | `G` |
-| 怎 | String | All indexes of s within S | List | `个` | `h` | `H` |
-| 怎 | String | All indexes of s within S | List | `个` | `h` | `H` |
-| 出 | String | Delete all instances of s from S | String | `好` | `i` | `I` |
-| 出 | List | For each pair of strings (s1, s2) in l, replace each instance of s1 in S with s2. If there are odd number of elements in l, for the last element it is replaced with empty string | String | `好` | `i` | `I` |
-| 点 | Lambda[T,Number] | Map | List | `来` | `j` | `J` |
-| 起 | Lambda[T,Number] | Filter | String | `人` | `k` | `K` |
-| 天 | Lambda[T,Number] | Group By | List[List[String]] | `那` | `l` | `L` |
-| 把 | Lambda[String,Number] | Filter out truthy | String | `要` | `m` | `M` |
-| 开 | Lambda[String,Number] | Reduce | List | `会` | `n` | `N` |
-| 让 | Lambda[T,Number] | Culmulative Reduction | List | `就` | `o` | `O` |
-| 给 | String | Sum with lambda | Number | `什` | `p` | `P` |
-| 但 | Lambda[T,Number] | Cumulative Sum with lambda | List | `没` | `q` | `Q` |
-| 谢 | Number | Take first n elements of S | List | `到` | `r` | `R` |
-| 着 | Number | Take last n elements of S | List | `说` | `s` | `S` |
-| 只 | Lambda[String,Number] | Take while lambda returns true | String | `吗` | `t` | `T` |
-| 些 | Number | Skip first n elements of S | String | `为` | `u` | `U` |
-| 如 | Number | Skip last n elements of S | String | `想` | `v` | `V` |
-| 家 | Lambda[T,Number] | Skip while lambda returns true | String | `能` | `w` | `W` |
-| 后 | Lambda[T,Number] | Sort with lambda | List | `上` | `x` | `X` |
-| 儿 | Lambda[T,Number] | Sort descending with lambda | List | `去` | `y` | `Y` |
-| 多 | Number | Get nth char (negative gets from back) | String | `道` | `z` | `Z` |
-| 多 | List | Foreach value in l, get nth element (negative gets from back) | List | `道` | `z` | `Z` |
-| 意 | Number | Contains the certain VObject (in this case number) | Number | `她` | `^` | `!` |
-| 意 | String | Contains the certain VObject (in this case string) | Number | `她` | `^` | `!` |
-| 别 | String | Remove all characters in s from S | String | `很` | `_` | `#` |
-| 别 | Number | Remove all characters in n from S | String | `很` | `_` | `#` |
-| 所 | Number | Convert S from base-n string to base-10 integer, else returns itself if invalid (supports base 2 - 36) | String/Number | `看` | `` ` `` | `$` |
-| 所 | String | Convert S from base-s string to base-10 integer, else returns itself if invalid | String/Number | `看` | `` ` `` | `$` |
-| 话 | String | Remove all | String | `可` | `{` | `%` |
-| 小 | String |  | String | `知` | `\|` | `&` |
-| 自 | String |  | String | `得` | `~` | `(` |
-| 回 | String |  | String | `过` | `？` | `*` |
-| 然 | String |  | String | `吧` | `、` | `+` |
-| 果 | String |  | String | `还` | `！` | `,` |
-| 发 | String |  | String | `对` | `￥` | `-` |
-| 见 | String |  | String | `里` | `…` | `/` |
-| 心 | String |  | String | `以` | `（` | `:` |
-| 走 | String |  | String | `都` | `—` | `;` |
-| 定 | String |  | String | `事` | `你` | `<` |
-| 听 | String |  | String | `子` | `我` | `=` |
-| 觉 | String |  | String | `生` | `的` | `>` |
-| 太 | String |  | String | `时` | `是` | `?` |
-| 该 | String | Pair | List | `样` | `了` | `@` |
-| 该 | Number | Pair | List | `样` | `了` | `@` |
-| 该 | List | Pair | List | `样` | `了` | `@` |
-| 当 | List | Equals | Number | `也` | `不` | `\` |
-| 当 | String | Equals | Number | `也` | `不` | `\` |
-| 当 | Number | Equals | Number | `也` | `不` | `\` |
+| 和 | String | Concatenation | String | `A` | `a` | `们` |
+| 和 | Number | Concatenation | String | `A` | `a` | `们` |
+| 和 | Number | Prepend S to l | String | `A` | `a` | `们` |
+| 下 | String | Split S on s | List | `B` | `b` | `这` |
+| 下 | Number | Split S on n | List | `B` | `b` | `这` |
+| 真 | String | Prepend S with s | String | `C` | `c` | `一` |
+| 现 | Number | Split S into chunks of size n | List | `D` | `d` | `他` |
+| 做 | Number | Split S into n chunks containing consecutive elements | List | `E` | `e` | `么` |
+| 大 | String | First index of s within S | Number | `F` | `f` | `在` |
+| 啊 | String | Last index of s within S | Number | `G` | `g` | `有` |
+| 怎 | String | All indexes of s within S | List | `H` | `h` | `个` |
+| 怎 | String | All indexes of s within S | List | `H` | `h` | `个` |
+| 出 | String | Delete all instances of s from S | String | `I` | `i` | `好` |
+| 出 | List | For each pair of strings (s1, s2) in l, replace each instance of s1 in S with s2. If there are odd number of elements in l, for the last element it is replaced with empty string | String | `I` | `i` | `好` |
+| 点 | Lambda[T,Number] | Map | List | `J` | `j` | `来` |
+| 起 | Lambda[T,Number] | Filter | String | `K` | `k` | `人` |
+| 天 | Lambda[T,Number] | Group By | List[List[String]] | `L` | `l` | `那` |
+| 把 | Lambda[String,Number] | Filter out truthy | String | `M` | `m` | `要` |
+| 开 | Lambda[String,Number] | Reduce | List | `N` | `n` | `会` |
+| 让 | Lambda[T,Number] | Culmulative Reduction | List | `O` | `o` | `就` |
+| 给 | String | Sum with lambda | Number | `P` | `p` | `什` |
+| 但 | Lambda[T,Number] | Cumulative Sum with lambda | List | `Q` | `q` | `没` |
+| 谢 | Number | Take first n elements of S | List | `R` | `r` | `到` |
+| 着 | Number | Take last n elements of S | List | `S` | `s` | `说` |
+| 只 | Lambda[String,Number] | Take while lambda returns true | String | `T` | `t` | `吗` |
+| 些 | Number | Skip first n elements of S | String | `U` | `u` | `为` |
+| 如 | Number | Skip last n elements of S | String | `V` | `v` | `想` |
+| 家 | Lambda[T,Number] | Skip while lambda returns true | String | `W` | `w` | `能` |
+| 后 | Lambda[T,Number] | Sort with lambda | List | `X` | `x` | `上` |
+| 儿 | Lambda[T,Number] | Sort descending with lambda | List | `Y` | `y` | `去` |
+| 多 | Number | Get nth char (negative gets from back) | String | `Z` | `z` | `道` |
+| 多 | List | Foreach value in l, get nth element (negative gets from back) | List | `Z` | `z` | `道` |
+| 意 | Number | Contains the certain VObject (in this case number) | Number | `!` | `^` | `她` |
+| 意 | String | Contains the certain VObject (in this case string) | Number | `!` | `^` | `她` |
+| 别 | String | Remove all characters in s from S | String | `#` | `_` | `很` |
+| 别 | Number | Remove all characters in n from S | String | `#` | `_` | `很` |
+| 所 | Number | Convert S from base-n string to base-10 integer, else returns itself if invalid (supports base 2 - 36) | String/Number | `$` | `` ` `` | `看` |
+| 所 | String | Convert S from base-s string to base-10 integer, else returns itself if invalid | String/Number | `$` | `` ` `` | `看` |
+| 话 | String | Remove all | String | `%` | `{` | `可` |
+| 小 | String |  | String | `&` | `\|` | `知` |
+| 自 | String |  | String | `(` | `~` | `得` |
+| 回 | String |  | String | `*` | `？` | `过` |
+| 然 | String |  | String | `+` | `、` | `吧` |
+| 果 | String |  | String | `,` | `！` | `还` |
+| 发 | String |  | String | `-` | `￥` | `对` |
+| 见 | String |  | String | `/` | `…` | `里` |
+| 心 | String |  | String | `:` | `（` | `以` |
+| 走 | String |  | String | `;` | `—` | `都` |
+| 定 | String |  | String | `<` | `你` | `事` |
+| 听 | String |  | String | `=` | `我` | `子` |
+| 觉 | String |  | String | `>` | `的` | `生` |
+| 太 | String |  | String | `?` | `是` | `时` |
+| 该 | String | Pair | List | `@` | `了` | `样` |
+| 该 | Number | Pair | List | `@` | `了` | `样` |
+| 该 | List | Pair | List | `@` | `了` | `样` |
+| 当 | List | Equals | Number | `\` | `不` | `也` |
+| 当 | String | Equals | Number | `\` | `不` | `也` |
+| 当 | Number | Equals | Number | `\` | `不` | `也` |
 
 ## List
 
 -------------------
 | Symbol | Argument Type | Description | Output Type | Tier 0 | 1 | 2 |
 ---------|---------------|-------------|-------------|--------|---|---|
-| 和 | List | Concatenation | List | `们` | `a` | `A` |
-| 和 | String | Append s to L | List | `们` | `a` | `A` |
-| 和 | Number | Append n to L | List | `们` | `a` | `A` |
-| 下 | String | Join L on s | String | `这` | `b` | `B` |
-| 下 | Number | Join L on n | List | `这` | `b` | `B` |
-| 真 | List | Prepend l to L | List | `一` | `c` | `C` |
-| 现 | Number | Split S into chunks of size n | List | `他` | `d` | `D` |
-| 做 | List | Split S into n chunks | List | `么` | `e` | `E` |
-| 大 | List | First index of s within S | List | `在` | `f` | `F` |
-| 啊 | List | Last index of s within S | List | `有` | `g` | `G` |
-| 怎 | List | All indexes of s within S | List | `个` | `h` | `H` |
-| 怎 | String | All indexes of s within S | List | `个` | `h` | `H` |
-| 怎 | List | All indexes of s within S | List | `个` | `h` | `H` |
-| 出 | String | Delete all instances of s from L | List | `好` | `i` | `I` |
-| 出 | Number | Delete all instances of s from L | List | `好` | `i` | `I` |
-| 点 | Lambda[T,Number] | Map | List | `来` | `j` | `J` |
-| 起 | Lambda[T,Number] | Filter | List | `人` | `k` | `K` |
-| 天 | Lambda[T,Number] | Group By | List | `那` | `l` | `L` |
-| 把 | Lambda[T,Number] | Filter out truthy | List | `要` | `m` | `M` |
-| 开 | Lambda[T,Number] | Reduce | List | `会` | `n` | `N` |
-| 让 | Lambda[T,Number] | Culmulative Reduction | List | `就` | `o` | `O` |
-| 给 | Lambda[T,Number] | Sum with lambda | Number | `什` | `p` | `P` |
-| 但 | Lambda[T,Number] | Cumulative Sum with lambda | List | `没` | `q` | `Q` |
-| 谢 | Number | Take first n elements of L | List | `到` | `r` | `R` |
-| 着 | Number | Take last n elements of L | List | `说` | `s` | `S` |
-| 只 | Lambda[T,Number] | Take while lambda returns true | List | `吗` | `t` | `T` |
-| 些 | Number | Skip first n elements of L | List | `为` | `u` | `U` |
-| 如 | Number | Skip last n elements of L | List | `想` | `v` | `V` |
-| 家 | Lambda[T,Number] | Skip while lambda returns true | List | `能` | `w` | `W` |
-| 后 | Lambda[T,Number] | Sort with lambda | List | `上` | `x` | `X` |
-| 儿 | Lambda[T,Number] | Sort descending with lambda | List | `去` | `y` | `Y` |
-| 多 | Number | Get nth element (negative gets from back) | T | `道` | `z` | `Z` |
-| 多 | List | Foreach value in l, get nth element (negative gets from back) | List | `道` | `z` | `Z` |
-| 意 | List | Contains the certain VObject (in this case list) | Number | `她` | `^` | `!` |
-| 意 | Number | Contains the certain VObject (in this case number) | Number | `她` | `^` | `!` |
-| 意 | String | Contains the certain VObject (in this case string) | Number | `她` | `^` | `!` |
-| 别 | Lambda[T, Number] | Given that L is of the structure [l, n] or [n,l], repeatedly pass the last element into the lambda and append it onto l until l is of n length, then return the nth element of l | T | `很` | `_` | `#` |
-| 所 | Lambda[T, Number] | Given that L is of the structure [l, n] or [n,l], repeatedly pass the last element into the lambda and append it onto l until l is of n length, then return the first n elements of l | T | `看` | `` ` `` | `$` |
-| 话 | List |  | List | `可` | `{` | `%` |
-| 小 | List |  | List | `知` | `\|` | `&` |
-| 自 | List |  | List | `得` | `~` | `(` |
-| 回 | List |  | List | `过` | `？` | `*` |
-| 然 | List |  | List | `吧` | `、` | `+` |
-| 果 | List |  | List | `还` | `！` | `,` |
-| 发 | List |  | List | `对` | `￥` | `-` |
-| 见 | List |  | List | `里` | `…` | `/` |
-| 心 | List |  | List | `以` | `（` | `:` |
-| 走 | List |  | List | `都` | `—` | `;` |
-| 定 | List |  | List | `事` | `你` | `<` |
-| 听 | List |  | List | `子` | `我` | `=` |
-| 觉 | List |  | List | `生` | `的` | `>` |
-| 太 | List |  | List | `时` | `是` | `?` |
-| 该 | List | Pair | List | `样` | `了` | `@` |
-| 该 | Number | Pair | List | `样` | `了` | `@` |
-| 该 | String | Pair | List | `样` | `了` | `@` |
-| 当 | List | Equals | Number | `也` | `不` | `\` |
-| 当 | String | Equals | Number | `也` | `不` | `\` |
-| 当 | Number | Equals | Number | `也` | `不` | `\` |
+| 和 | List | Concatenation | List | `A` | `a` | `们` |
+| 和 | String | Append s to L | List | `A` | `a` | `们` |
+| 和 | Number | Append n to L | List | `A` | `a` | `们` |
+| 下 | String | Join L on s | String | `B` | `b` | `这` |
+| 下 | Number | Join L on n | List | `B` | `b` | `这` |
+| 真 | List | Prepend l to L | List | `C` | `c` | `一` |
+| 现 | Number | Split S into chunks of size n | List | `D` | `d` | `他` |
+| 做 | List | Split S into n chunks | List | `E` | `e` | `么` |
+| 大 | List | First index of s within S | List | `F` | `f` | `在` |
+| 啊 | List | Last index of s within S | List | `G` | `g` | `有` |
+| 怎 | List | All indexes of s within S | List | `H` | `h` | `个` |
+| 怎 | String | All indexes of s within S | List | `H` | `h` | `个` |
+| 怎 | List | All indexes of s within S | List | `H` | `h` | `个` |
+| 出 | String | Delete all instances of s from L | List | `I` | `i` | `好` |
+| 出 | Number | Delete all instances of s from L | List | `I` | `i` | `好` |
+| 点 | Lambda[T,Number] | Map | List | `J` | `j` | `来` |
+| 起 | Lambda[T,Number] | Filter | List | `K` | `k` | `人` |
+| 天 | Lambda[T,Number] | Group By | List | `L` | `l` | `那` |
+| 把 | Lambda[T,Number] | Filter out truthy | List | `M` | `m` | `要` |
+| 开 | Lambda[T,Number] | Reduce | List | `N` | `n` | `会` |
+| 让 | Lambda[T,Number] | Culmulative Reduction | List | `O` | `o` | `就` |
+| 给 | Lambda[T,Number] | Sum with lambda | Number | `P` | `p` | `什` |
+| 但 | Lambda[T,Number] | Cumulative Sum with lambda | List | `Q` | `q` | `没` |
+| 谢 | Number | Take first n elements of L | List | `R` | `r` | `到` |
+| 着 | Number | Take last n elements of L | List | `S` | `s` | `说` |
+| 只 | Lambda[T,Number] | Take while lambda returns true | List | `T` | `t` | `吗` |
+| 些 | Number | Skip first n elements of L | List | `U` | `u` | `为` |
+| 如 | Number | Skip last n elements of L | List | `V` | `v` | `想` |
+| 家 | Lambda[T,Number] | Skip while lambda returns true | List | `W` | `w` | `能` |
+| 后 | Lambda[T,Number] | Sort with lambda | List | `X` | `x` | `上` |
+| 儿 | Lambda[T,Number] | Sort descending with lambda | List | `Y` | `y` | `去` |
+| 多 | Number | Get nth element (negative gets from back) | T | `Z` | `z` | `道` |
+| 多 | List | Foreach value in l, get nth element (negative gets from back) | List | `Z` | `z` | `道` |
+| 意 | List | Contains the certain VObject (in this case list) | Number | `!` | `^` | `她` |
+| 意 | Number | Contains the certain VObject (in this case number) | Number | `!` | `^` | `她` |
+| 意 | String | Contains the certain VObject (in this case string) | Number | `!` | `^` | `她` |
+| 别 | Lambda[T, Number] | Given that L is of the structure [l, n] or [n,l], repeatedly pass the last element into the lambda and append it onto l until l is of n length, then return the nth element of l | T | `#` | `_` | `很` |
+| 所 | Lambda[T, Number] | Given that L is of the structure [l, n] or [n,l], repeatedly pass the last element into the lambda and append it onto l until l is of n length, then return the first n elements of l | T | `$` | `` ` `` | `看` |
+| 话 | List |  | List | `%` | `{` | `可` |
+| 小 | List |  | List | `&` | `\|` | `知` |
+| 自 | List |  | List | `(` | `~` | `得` |
+| 回 | List |  | List | `*` | `？` | `过` |
+| 然 | List |  | List | `+` | `、` | `吧` |
+| 果 | List |  | List | `,` | `！` | `还` |
+| 发 | List |  | List | `-` | `￥` | `对` |
+| 见 | List |  | List | `/` | `…` | `里` |
+| 心 | List |  | List | `:` | `（` | `以` |
+| 走 | List |  | List | `;` | `—` | `都` |
+| 定 | List |  | List | `<` | `你` | `事` |
+| 听 | List |  | List | `=` | `我` | `子` |
+| 觉 | List |  | List | `>` | `的` | `生` |
+| 太 | List |  | List | `?` | `是` | `时` |
+| 该 | List | Pair | List | `@` | `了` | `样` |
+| 该 | Number | Pair | List | `@` | `了` | `样` |
+| 该 | String | Pair | List | `@` | `了` | `样` |
+| 当 | List | Equals | Number | `\` | `不` | `也` |
+| 当 | String | Equals | Number | `\` | `不` | `也` |
+| 当 | Number | Equals | Number | `\` | `不` | `也` |
