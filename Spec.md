@@ -38,7 +38,7 @@ For larger numbers, a compressed number literal form is being worked on. Anythin
 
 ### Lists
 Lists are what they sound like: a list of values (which can be strings, numbers, or other lists).
-List literals are `[...]`, where the `...` is a collection of expressions. Additionally you can define lists with the `当` function (which pairs it's left and right arguments into a length 2 list).
+You can define lists with the `当` function (which pairs it's left and right arguments into a length 2 list). There are no list literals.
 
 ## Input
 The first four inputs are saved to the input variable `哦`,`情`,`作`, and `跟`
